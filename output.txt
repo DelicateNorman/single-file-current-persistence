@@ -1,0 +1,8 @@
+q1 [898651, 898653] in millionths
+hot1 [669905, 669907] in millionths
+q2 [826878, 826979] in millionths
+hot2 [510701, 510801] in millionths
+rejected 16
+sites 2 terminal histories 4 all lower counts and record increments agree
+sites 4 terminal histories 104976 all lower counts and record increments agree
+sites 6 terminal histories 1000000 all lower counts and record increments agree

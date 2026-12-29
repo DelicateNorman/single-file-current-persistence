@@ -1,0 +1,8 @@
+# Development notes
+
+29 December 2026. Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal proposer contributions. OpenAI Codex (gpt-6.3-astra high) supported the work.
+
+* Scope. We screened the Physics Commons catalog and repository for persistence and single-file transport. We checked the equilibrium normalization and moment inequality in Peligrad and Sethuraman, the stationary-increment range result in Aurzada et al. and the first-passage studies cited in the paper. This limited search establishes no priority claim.
+* Records. We checked the clock rate, central pair probability and the left limit before the record. Reversing gives the conditioned initial pair. Applying the identity to path marks over a short relative time window gives the limiting path selection. Integration of powers of the maximum separately identifies its endpoint.
+* Equilibrium. An attempted estimate by discarding an initial segment would lose the negative current accumulated there. We discarded that argument. Comparing past and future maxima from a stationary cut keeps the current offset exactly. We verified the sign of the heat equation, the sum of squared sensitivities for the predictable bracket, the conditional exponential estimate and the geometric sum over scales. The upper bound retains a subpolynomial loss.
+* Numerical checks. We checked the recurrence using the full right population rather than counting individual signed jumps. Independent enumeration reaches one million terminal histories for the six-site test. The verifier rejects all 16 altered entries. A fresh directory produced identical output. The boxes check the comparison probabilities at fixed times. They establish no asymptotic prefactor.
